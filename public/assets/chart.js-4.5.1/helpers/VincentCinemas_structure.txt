@@ -1,0 +1,6 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- helpers 
+          helpers.cjs
+          helpers.d.ts
+          helpers.js
+          package.json
+          VincentCinemas_structure.txt

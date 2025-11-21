@@ -1,0 +1,9 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- types 
+            animation.d.ts
+            basic.d.ts
+            color.d.ts
+            geometric.d.ts
+            index.d.ts
+            layout.d.ts
+            utils.d.ts
+            VincentCinemas_structure.txt

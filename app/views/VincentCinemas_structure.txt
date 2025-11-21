@@ -1,0 +1,15 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   +-- views 
+      [banners]
+      [layouts]
+      [movies]
+      [offers]
+      [tickets]
+      [users]
+      VincentCinemas_structure.txt
+    [views]
+      VincentCinemas_structure.txt
+    [views]
+      VincentCinemas_structure.txt
+    [views]
+      VincentCinemas_structure.txt
+    [views]

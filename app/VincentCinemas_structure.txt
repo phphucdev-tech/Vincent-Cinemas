@@ -1,0 +1,22 @@
+|   |   +-- app 
+    [admin]
+    [api]
+    [config]
+    [controllers]
+    [core]
+    [cron]
+    [include]
+    [models]
+    [views]
+    upload.php
+    VincentCinemas_structure.txt
+  [app]
+    upload.php
+    VincentCinemas_structure.txt
+  [app]
+    upload.php
+    VincentCinemas_structure.txt
+  [app]
+    upload.php
+    VincentCinemas_structure.txt
+  [app]

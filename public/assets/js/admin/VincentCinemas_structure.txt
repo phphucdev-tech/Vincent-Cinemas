@@ -1,0 +1,12 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- admin 
+          admin_showtime.js
+          dataTables.bootstrap5.min.js
+          jquery.dataTables.min.js
+          revenue_chart.js
+          VincentCinemas_structure.txt
+        [admin]
+          admin_showtime.js
+          dataTables.bootstrap5.min.js
+          jquery.dataTables.min.js
+          revenue_chart.js
+          VincentCinemas_structure.txt

@@ -1,0 +1,5 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- vendor 
+    [phpmailer]
+    VincentCinemas_structure.txt
+  [vendor]
+    VincentCinemas_structure.txt

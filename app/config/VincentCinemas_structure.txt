@@ -1,0 +1,15 @@
+|   |   |   |   |   |   +-- config 
+      config.php
+      VincentCinemas_structure.txt
+    [config]
+      config.php
+      VincentCinemas_structure.txt
+    [config]
+      config.php
+      VincentCinemas_structure.txt
+    [config]
+      config.php
+      VincentCinemas_structure.txt
+    [config]
+      config.php
+      VincentCinemas_structure.txt

@@ -1,0 +1,13 @@
+|   |   |   +-- admin 
+      [showtimes]
+      VincentCinemas_structure.txt
+    [admin]
+      VincentCinemas_structure.txt
+    [admin]
+      VincentCinemas_structure.txt
+    [admin]
+      admin_activity.php
+      VincentCinemas_structure.txt
+    [admin]
+      admin_activity.php
+      VincentCinemas_structure.txt

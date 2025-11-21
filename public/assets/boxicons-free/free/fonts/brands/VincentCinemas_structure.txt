@@ -1,0 +1,23 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- brands 
+            [brands]
+              animations.css
+              boxicons-brands.css
+              boxicons-brands.html
+              boxicons-brands.json
+              boxicons-brands.min.css
+              boxicons-brands.ttf
+              boxicons-brands.woff
+              boxicons-brands.woff2
+              transformations.css
+              VincentCinemas_structure.txt
+            [brands]
+              animations.css
+              boxicons-brands.css
+              boxicons-brands.html
+              boxicons-brands.json
+              boxicons-brands.min.css
+              boxicons-brands.ttf
+              boxicons-brands.woff
+              boxicons-brands.woff2
+              transformations.css
+              VincentCinemas_structure.txt

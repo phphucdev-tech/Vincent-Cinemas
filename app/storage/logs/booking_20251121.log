@@ -1,0 +1,5 @@
+[21-Nov-2025 10:19:08 Asia/Ho_Chi_Minh] [BOOKING ERROR] Call to a member function bind_param() on bool
+[21-Nov-2025 10:21:19 Asia/Ho_Chi_Minh] [BOOKING ERROR] Lỗi PREPARE stmt (online payment): Unknown column 'user_id' in 'field list' | SQL: 
+        INSERT INTO payments (ticket_id, user_id, method, amount, status, provider_txn_id, created_at)
+        VALUES (NULL, ?, 'online', ?, 'pending', ?, NOW())
+    

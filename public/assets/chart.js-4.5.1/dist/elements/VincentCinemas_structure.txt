@@ -1,0 +1,7 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- elements 
+            element.arc.d.ts
+            element.bar.d.ts
+            element.line.d.ts
+            element.point.d.ts
+            index.d.ts
+            VincentCinemas_structure.txt

@@ -1,0 +1,20 @@
+|   |   |   |   +-- showtimes 
+        api.php
+        index.php
+        VincentCinemas_structure.txt
+      [showtimes]
+        api.php
+        index.php
+        VincentCinemas_structure.txt
+      [showtimes]
+        api.php
+        index.php
+        VincentCinemas_structure.txt
+      [showtimes]
+        api.php
+        index.php
+        VincentCinemas_structure.txt
+      [showtimes]
+        api.php
+        index.php
+        VincentCinemas_structure.txt

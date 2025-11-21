@@ -1,0 +1,15 @@
+|   |   |   |   |   |   |   |   |   |   +-- cron 
+      generate_showtimes.php
+      VincentCinemas_structure.txt
+    [cron]
+      generate_showtimes.php
+      VincentCinemas_structure.txt
+    [cron]
+      generate_showtimes.php
+      VincentCinemas_structure.txt
+    [cron]
+      generate_showtimes.php
+      VincentCinemas_structure.txt
+    [cron]
+      generate_showtimes.php
+      VincentCinemas_structure.txt

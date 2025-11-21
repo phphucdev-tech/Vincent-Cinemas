@@ -1,0 +1,10 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- loading 
+      confirm_loading.php
+      VincentCinemas_structure.txt
+    [loading]
+      confirm_loading.php
+      VincentCinemas_structure.txt
+    [loading]
+      confirm_loading.php
+      loader.php
+      VincentCinemas_structure.txt

@@ -1,0 +1,18 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- phpmailer 
+      DSNConfigurator.php
+      Exception.php
+      OAuth.php
+      OAuthTokenProvider.php
+      PHPMailer.php
+      POP3.php
+      SMTP.php
+      VincentCinemas_structure.txt
+    [phpmailer]
+      DSNConfigurator.php
+      Exception.php
+      OAuth.php
+      OAuthTokenProvider.php
+      PHPMailer.php
+      POP3.php
+      SMTP.php
+      VincentCinemas_structure.txt

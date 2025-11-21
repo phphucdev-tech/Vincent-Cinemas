@@ -1,0 +1,20 @@
+|   |   |   |   |   |   |   |   |   |   |   |   +-- models 
+      movie.php
+      ShowtimeModel.php
+      VincentCinemas_structure.txt
+    [models]
+      movie.php
+      ShowtimeModel.php
+      VincentCinemas_structure.txt
+    [models]
+      movie.php
+      ShowtimeModel.php
+      VincentCinemas_structure.txt
+    [models]
+      movie.php
+      ShowtimeModel.php
+      VincentCinemas_structure.txt
+    [models]
+      movie.php
+      ShowtimeModel.php
+      VincentCinemas_structure.txt

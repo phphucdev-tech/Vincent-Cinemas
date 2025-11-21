@@ -1,0 +1,23 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- core 
+            core.adapters.d.ts
+            core.animation.d.ts
+            core.animations.d.ts
+            core.animations.defaults.d.ts
+            core.animator.d.ts
+            core.config.d.ts
+            core.controller.d.ts
+            core.datasetController.d.ts
+            core.defaults.d.ts
+            core.element.d.ts
+            core.interaction.d.ts
+            core.layouts.d.ts
+            core.layouts.defaults.d.ts
+            core.plugins.d.ts
+            core.registry.d.ts
+            core.scale.autoskip.d.ts
+            core.scale.d.ts
+            core.scale.defaults.d.ts
+            core.ticks.d.ts
+            core.typedRegistry.d.ts
+            index.d.ts
+            VincentCinemas_structure.txt

@@ -1,0 +1,10 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- plugins 
+            [plugin.filler]
+            index.d.ts
+            plugin.colors.d.ts
+            plugin.decimation.d.ts
+            plugin.legend.d.ts
+            plugin.subtitle.d.ts
+            plugin.title.d.ts
+            plugin.tooltip.d.ts
+            VincentCinemas_structure.txt

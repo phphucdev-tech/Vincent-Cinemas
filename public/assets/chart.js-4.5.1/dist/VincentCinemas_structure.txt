@@ -1,0 +1,26 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- dist 
+          [chunks]
+          [controllers]
+          [core]
+          [elements]
+          [helpers]
+          [platform]
+          [plugins]
+          [scales]
+          [types]
+          chart.cjs
+          chart.cjs.map
+          chart.js
+          chart.js.map
+          chart.umd.js
+          chart.umd.js.map
+          chart.umd.min.js
+          chart.umd.min.js.map
+          helpers.cjs
+          helpers.cjs.map
+          helpers.js
+          helpers.js.map
+          index.d.ts
+          index.umd.d.ts
+          types.d.ts
+          VincentCinemas_structure.txt

@@ -1,0 +1,7 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "1.29",
+        "google/apiclient": "2.15",
+        "facebook/graph-sdk": "^5.1"
+    }
+}

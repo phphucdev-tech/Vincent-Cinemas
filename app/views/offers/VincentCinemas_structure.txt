@@ -1,0 +1,12 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- offers 
+        offers.php
+        VincentCinemas_structure.txt
+      [offers]
+        offers.php
+        VincentCinemas_structure.txt
+      [offers]
+        offers.php
+        VincentCinemas_structure.txt
+      [offers]
+        offers.php
+        VincentCinemas_structure.txt

@@ -1,0 +1,19 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- basic 
+            [basic]
+              boxicons.css
+              boxicons.html
+              boxicons.json
+              boxicons.min.css
+              boxicons.ttf
+              boxicons.woff
+              boxicons.woff2
+              VincentCinemas_structure.txt
+            [basic]
+              boxicons.css
+              boxicons.html
+              boxicons.json
+              boxicons.min.css
+              boxicons.ttf
+              boxicons.woff
+              boxicons.woff2
+              VincentCinemas_structure.txt

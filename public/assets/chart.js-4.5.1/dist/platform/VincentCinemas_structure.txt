@@ -1,0 +1,6 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- platform 
+            index.d.ts
+            platform.base.d.ts
+            platform.basic.d.ts
+            platform.dom.d.ts
+            VincentCinemas_structure.txt

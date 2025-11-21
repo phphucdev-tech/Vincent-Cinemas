@@ -1,0 +1,20 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- helpers 
+            helpers.canvas.d.ts
+            helpers.collection.d.ts
+            helpers.color.d.ts
+            helpers.config.d.ts
+            helpers.config.types.d.ts
+            helpers.core.d.ts
+            helpers.curve.d.ts
+            helpers.dataset.d.ts
+            helpers.dom.d.ts
+            helpers.easing.d.ts
+            helpers.extras.d.ts
+            helpers.interpolation.d.ts
+            helpers.intl.d.ts
+            helpers.math.d.ts
+            helpers.options.d.ts
+            helpers.rtl.d.ts
+            helpers.segment.d.ts
+            index.d.ts
+            VincentCinemas_structure.txt

@@ -1,0 +1,12 @@
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   +-- tickets 
+        booking.php
+        VincentCinemas_structure.txt
+      [tickets]
+        booking.php
+        VincentCinemas_structure.txt
+      [tickets]
+        booking.php
+        VincentCinemas_structure.txt
+      [tickets]
+        booking.php
+        VincentCinemas_structure.txt
